@@ -52,3 +52,4 @@ The app will open at `http://localhost:3000`
 - CSS3 (Glassmorphism, Animations)
 - Google Fonts (Outfit, JetBrains Mono)
 
+
